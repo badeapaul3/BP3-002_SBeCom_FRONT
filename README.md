@@ -1,16 +1,31 @@
-# React + Vite
+# SBeCom Front End (work in progress)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+The React front end for the [SBeCom](https://github.com/badeapaul3/BP3-002_SBeCom) e-commerce backend.
 
-Currently, two official plugins are available:
+## Status
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+**Early scaffold.** This repository currently contains the Vite + React starter (`App.jsx`, `main.jsx`) and
+no product screens yet. It is public so the full-stack intent is visible, not because it is finished.
 
-## React Compiler
+If you are looking for the substance of this project, it is in the backend:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- [BP3-002_SBeCom](https://github.com/badeapaul3/BP3-002_SBeCom) — the Spring Boot API
+- [BP3-003_SBeCom_Microservices_EDA_v2](https://github.com/badeapaul3/BP3-003_SBeCom_Microservices_EDA_v2) —
+  the event-driven microservices version
 
-## Expanding the ESLint configuration
+## Planned
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Catalogue browsing, cart and checkout against the `/api` endpoints, and JWT session handling.
+
+## Stack
+
+React 19 · Vite · ESLint
+
+```bash
+npm install
+npm run dev
+```
+
+## License
+
+MIT — see [LICENSE](./LICENSE).
